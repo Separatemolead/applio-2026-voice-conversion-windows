@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Applio 2026 logo" width="96"></p>
 <h1 align="center">Applio 2026</h1>
 <p align="center">Open-source voice conversion and voice cloning suite: convert audio, change your voice live, train custom RVC models and blend voices</p>
+<p align="center"><b>Applio 2026 3.8.1 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -177,6 +178,14 @@ Gradio requires ticking I agree to the terms of use before a job starts; the box
 Both come from the official applio.org site. The first is the Desktop Convert Audio workspace screenshot, labelled on the site as the main voice conversion workspace, showing the sidebar with Convert Audio, Realtime, Text to Speech, Models, Training, Voice Blender, TensorBoard, Audio Tools, Audio Separator and Settings, plus the Voice Model and Audio Source tabs. The second is the Gradio interface screenshot showing the same Convert Audio page inside the browser UI.
 
 </details>
+
+<details>
+<summary>Where can I download Applio 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Applio 2026 3.8.1 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: applio 2026 free download, applio 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
